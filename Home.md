@@ -1,3 +1,3 @@
 Interesting Links 
 
-[second](Java-Script-Links)
+[JavaScript Section](Java-Script-Links)
