@@ -1,3 +1,3 @@
 Interesting Links 
 
-[second](second)
+[second](Java-Script-Links)
